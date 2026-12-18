@@ -1,4 +1,4 @@
-# Violent Deaths at Prehistoric Archaeological Sites
+# Examining the Rate of Violent Deaths at Prehistoric Archaeological Sites
 
 This project analyses the rate of violent death as documented at a selection of archaeological sites from a variety of time periods and geographic locations.
 
@@ -39,16 +39,16 @@ File used: prehistoric_violence.csv
 
 ## Output
 
-├── figures/
-│   ├── chronological_comparison.png
-│   ├── regional_comparison.png
-│   └── period_sample_sizes.png
+- figures/
+    - chronological_comparison.png
+    - regional_comparison.png
+    - period_sample_sizes.png
 
-├── results/
-│   ├── cleaned_data.csv
-│   ├── period_statistics.csv
-│   ├── regional_statistics.csv
-│   └── kruskal_wallis_results.csv
+- results/
+    - cleaned_data.csv
+    - period_statistics.csv
+    - regional_statistics.csv
+    - kruskal_wallis_results.csv
 
 
 ## How to run
