@@ -1,0 +1,100 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage[margin=1in]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage[numbers]{natbib} % for numeric references
+
+\begin{document}
+
+\begin{titlepage}
+    \begin{center}
+        \includegraphics[width=3cm]{MSP-logo.jpg} 
+        \vspace{1cm}
+        
+        \textbf{\LARGE Prehistoric Violence:}\\
+        \textbf{\LARGE An Analysis of Violent Deaths at Prehistoric Archaeological Sites}
+        
+        \vspace{1.5cm}
+        
+        \textbf{\Large Neal Tovstiga (i6289249)}
+        
+        \vfill
+        
+        \large Date: Nov/Dec 2026
+        
+    \end{center}
+\end{titlepage}
+
+\newpage
+
+\section*{Introduction}
+Violence has been a part of human life since the beginning of recorded history, and even since prehistory.  Excavations at archaeological sites regularly uncover human remains, and forensic analysis indicates that a number of these people met violent ends.   With data collected from archaeological sites, we can thus analyse the proportion of human remains found to have violent deaths.  Thus, we can examine the following question: How does the proportion of violent deaths recorded at prehistoric archaeological sites vary between chronological periods and geographical regions?
+
+\section*{Data sample}
+The dataset used in this analysis, "\textit{Share of deaths from violence at prehistoric archaeological sites}"~\cite{prehistoricdeaths_dataset}, contains a list of 26 archaeological sites worldwide, ranging in age from approximately 12,000 BC to 1600 AD, with the proportion of remains showing violent death expressed as a percentage of all documented remains found.
+
+
+The key data points in this analysis include:
+
+\begin{itemize}
+\item The age of the site
+\item The geographic location of the site
+\item The proportion of violent deaths
+\end{itemize}
+
+As the data sample covers a wide range of ages, the sites have been grouped into chronological categories, based roughly on corresponding historical periods:
+
+\begin{itemize}
+\item Palaeolithic (Old Stone Age): older than 10,000 BC
+\item Mesolithic (Middle Stone Age): 10,000 - 6,000 BC
+\item Neolithic (New Stone Age): 6,000 - 3,000 BC
+\item Bronze Age: 3,000 - 1,200 BC
+\item Iron Age/Antiquity: 1,200 BC - 500 AD
+\item Medieval: 500 AD onwards
+\end{itemize}
+
+
+\section*{Results and discussion}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.8\linewidth]{chronological_comparison.png}
+\caption{\label{chronological_comparison.png}Rate of Violent Death (Percent) Across Time Periods}
+\end{figure}
+
+The results show a gradual decrease in violent death from the Palaeolithic until the Bronze Age, with a subsequent increase in the Iron Age/Antiquity and Medieval periods. (Figure 1).
+
+The data was analysed using a Kruskal-Wallis test:
+
+\[
+H = \frac{12}{N(N+1)}\sum_{i=1}^{k}\frac{R_i^2}{n_i}-3(N+1)
+\]
+
+This test was used as it is non-parametric and the data sample is small with an uneven distribution of data points.  The Bronze Age chronological category was omitted as it includes only one data point, and the test requires at least two data points per category. (Figure 2). The test resulted in a value of H = 3.1621 and a p-value of 0.5311 (significance threshold of 0.05), indicating that the differences are not statistically significant.  A brief comparison of the geographic regions of the sites indicates that Asia shows the highest proportion of violent death at 30 percent , and Africa the lowest at 12 percent (Figure 3).
+
+A major limitation is the small size of the data set as well as its uneven distribution of data points.  For example, the Bronze Age category contains only one site, which is not representative.  Similarly, the Asia geographic region also has only one site, meaning it is not possible to draw a statistically meaningful conclusion in terms of geographic distribution.  As larger data sample would be needed to obtain statistically significant results.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.8\linewidth]{period_sample_sizes.png}
+\caption{\label{period_sample_sizes.png}Sample Size per Chronological Period}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.8\linewidth]{regional_comparison.png}
+\caption{\label{regional_comparison.png}Mean Rate of Violent Death (Percent) by Geographical Region.}
+\end{figure}
+
+\begin{thebibliography}{9}
+
+\bibitem{prehistoricdeaths_dataset}
+Our World in Data. 
+\textit{Share of deaths from violence at prehistoric archaeological sites}. 
+Available at: \href{https://ourworldindata.org/grapher/share-of-violent-deaths-prehistoric-archaeological-sites}{https://ourworldindata.org/grapher/share-of-violent-deaths-prehistoric-archaeological-sites}.
+
+\end{thebibliography}
+\end{document}
