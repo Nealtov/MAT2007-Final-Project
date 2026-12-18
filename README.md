@@ -39,12 +39,12 @@ File used: prehistoric_violence.csv
 
 ## Output
 
-- figures/
+- figures
     - chronological_comparison.png
     - regional_comparison.png
     - period_sample_sizes.png
 
-- results/
+- results
     - cleaned_data.csv
     - period_statistics.csv
     - regional_statistics.csv
